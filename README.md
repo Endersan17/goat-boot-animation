@@ -10,20 +10,7 @@ Goat Boot Animation is a Linux tool that converts MP4 videos into Android boot a
 **Create custom boot animations for Magisk from MP4 videos with this easy-to-use tool!**
 
 ---
-
- ⠀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣳⣶⡀
- ⢘⣿⠛⠛⠛⠛⠛⠚⠛⠛⠛⠛⢻⡇
- ⢸⣽⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇
- ⠈⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇
- ⢰⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇
- ⢸⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇   -------------------
- ⢸⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇<||GOAT BOOT ANIMATION|
- ⢸⣹⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇   -------------------
- ⢸⣽⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇
- ⢸⣸⣠⣀⢀⣄⠀⡤⠤⣄⡤⢄⣿⡇
- ⢸⢿⠑⠷⠋⠻⠿⠣⠤⠏⠓⠚⢙⡇
- ⢸⡎⣴⣶⣶⣾⠷⠿⢗⣔⣶⣶⣾⡇
- ⠀⠙⠿⠿⠿⠿⠿⠿⠽⠿⠿⠿⠟⠁
+![Proyect Logo](assets_readme/logo.png)
 
 
 ## ✨ Features
@@ -58,12 +45,12 @@ Goat Boot Animation is a Linux tool that converts MP4 videos into Android boot a
 # 🚀 Quick Start
 
 ## Linux Users:
-```bash
+
 ### Option 1 (recomended)
 -Download goatbootanimation.zip file from [Releases](../../releases)
 -Extract goatbootaniamtion.zip
 
-# Option 2 (clone repository)
+### Option 2 (clone repository)
 
 ## Clone the repository
 git clone https://github.com/yourusername/goat-boot-animation.git
@@ -74,10 +61,14 @@ cd goat-boot-animation
 
 ## 📁 Project Structure
 
-```
+```bash
 goat-boot-animation/
 ├── goatbootanimation.py         #Script made in python
-│   
+│
+|-- assets_readme/
+|   └── logo.png
+|   └── sigmabootanimation.gif
+|   └── waguribootanimation.gif
 ├── Scripts/
 │   └── goat_animation_linux.sh  # Linux bash script will transform the video.mp4 a module.zip
 |   └── linux_dependencies.sh    # Linux bash script for check dependencies
@@ -103,9 +94,9 @@ goat-boot-animation/
 - File name: `input.mp4` (or specify custom name)
 
 ### Step 2: Run the Creator
-#### Linux:
-```bash
-## Option 1 (easy mode)
+## Linux:
+
+### Option 1 (easy mode)
 -Copy your video to:
 ```
 scripts/
@@ -116,8 +107,8 @@ python3 goatbootanimation.py
 ```
 -Follow the on-screen instructions
 
-# Option2 (Command-line mode)
-- Go for folder
+### Option2 (Command-line mode)
+-Go for folder
 ```
 scripts/
 ```
@@ -134,6 +125,11 @@ bash goat_animation.sh {videoname.mp4} {name module magisk for create}
 5. Reboot your device
 
 ---
+## Examples
+| Video | Name Video |
+|------------|--------|
+| ![Video sigma](assets_readme/sigmabootanimation.gif) | sigmabootanimation |
+| ![Video waguri](assets_readme/waguribootanimation.gif) | waguribootanimation |
 
 ---
 
@@ -259,8 +255,10 @@ cd goat-boot-animation
 # Test Linux version
 chmod +x linux/goat_animation_linux.sh
 ./linux/goat_animation_linux.sh
+
+# other option
+bash goat_animation_linux.sh
 ```
-bash goat_animation_linux
 ---
 ## Please, if you can, contribute by creating the Windows version
 
@@ -268,7 +266,7 @@ bash goat_animation_linux
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-```
+
 ---
 
 ## 🙏 Acknowledgments
@@ -280,17 +278,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📞 Support
-
-Having issues? Here's how to get help:
-
-1. **Check** the [Troubleshooting](#-troubleshooting) section
-2. **Search** existing [Issues](../../issues)
-3. **Create** a new issue with:
-   - Detailed description
-   - Steps to reproduce
-   - Expected vs actual behavior
-   - Screenshots if applicable
 
 ### Current Version: v1.0
 - Basic MP4 to boot animation conversion
@@ -300,13 +287,6 @@ Having issues? Here's how to get help:
 ---
 
 
-
-<div align="center">
-
-### Made with by Endersan17
+### Made by Endersan17
 
 *If this tool helped you, consider giving it a ⭐!*
-
-[⬆ Back to Top](#-goat-boot-animation)
-
-</div>
