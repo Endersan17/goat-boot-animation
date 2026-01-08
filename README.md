@@ -26,7 +26,7 @@ Goat Boot Animation is a Linux tool that converts MP4 videos into Android boot a
 
 # Support Operating System
 ### Linux
--for now only works in linux systems but If you'd like to contribute to the Windows version, I'd appreciate it 
+-for now only works in linux systems but If you'd like to contribute to the Windows version, I'd appreciate it<br>
 -any linux distro
 
 # 📋 Requirements and dependencies
@@ -47,14 +47,13 @@ Goat Boot Animation is a Linux tool that converts MP4 videos into Android boot a
 ## Linux Users:
 
 ### Option 1 (recomended)
--Download goatbootanimation.zip file from [Releases](../../releases)
+-Download goatbootanimation.zip file from [Releases](../../releases)<br>
 -Extract goatbootaniamtion.zip
 
 ### Option 2 (clone repository)
 
-## Clone the repository
-git clone https://github.com/yourusername/goat-boot-animation.git
-cd goat-boot-animation
+git clone https://github.com/Endersan17/goat-boot-animation.git <br>
+cd goat-boot-animation<br>
 -Extract goatbootanimation.zip
 
 ---
